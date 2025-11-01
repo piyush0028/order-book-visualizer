@@ -9,7 +9,7 @@ A high-performance, real-time cryptocurrency order book built with Next.js, Type
 
 ## 🚀 Live Demo
 
-[Add your Vercel deployment URL here]
+[https://order-book-visualizer-i3ibrmsd6-mr-xyzs-projects-aa87437d.vercel.app](https://order-book-visualizer-i3ibrmsd6-mr-xyzs-projects-aa87437d.vercel.app)
 
 ## 📋 Assignment Requirements Met
 
@@ -39,7 +39,7 @@ A high-performance, real-time cryptocurrency order book built with Next.js, Type
 
 ```bash
 # Clone the repository
-git clone <your-repo-url>
+git clone https://github.com/piyush0028/order-book-visualizer.git
 cd order-book-visualizer
 
 # Install dependencies
