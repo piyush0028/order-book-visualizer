@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Real-Time Order Book Visualizer
 
-## Getting Started
+A high-performance, real-time cryptocurrency order book built with Next.js, TypeScript, and Tailwind CSS. Connects directly to Binance WebSocket API for live BTC/USDT market data.
 
-First, run the development server:
+![Order Book Demo](https://img.shields.io/badge/Live-Demo-brightgreen)
+![Next.js](https://img.shields.io/badge/Next.js-14-black)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)
+![Tailwind](https://img.shields.io/badge/Tailwind-CSS-38B2AC)
+
+## 🚀 Live Demo
+
+[Add your Vercel deployment URL here]
+
+## 📋 Assignment Requirements Met
+
+### ✅ Core Requirements
+- **Real-time WebSocket Connection** to Binance API
+- **Order Book Visualization** with bids/asks and depth charts
+- **Recent Trades** with directional highlighting
+- **High-performance** UI with no lag on high-frequency data
+
+### ✅ Technical Implementation
+- **Next.js 14** with App Router and TypeScript
+- **Custom WebSocket Hook** with reconnection logic
+- **Efficient State Management** using React hooks
+- **Professional UI** with Tailwind CSS
+- **Mobile-responsive** design
+
+## 🛠 Tech Stack
+
+- **Framework**: Next.js 14 (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **State Management**: React Hooks + Zustand patterns
+- **Real-time Data**: Binance WebSocket API
+- **Deployment**: Vercel
+
+## 📦 Installation & Setup
 
 ```bash
+# Clone the repository
+git clone <your-repo-url>
+cd order-book-visualizer
+
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
